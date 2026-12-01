@@ -4,6 +4,6 @@
 
 💊 : ”Hello... I occasionally serve as an assistant to *Dessa*. I hope I can do a good job... I really hope I can pull this off...”
 
-her full name is **Phillipa Capsulon**, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭
+her full name is **Phillipa Capsulon**, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭 also my usual pony is **Phil** or another version of **Phil**🥹🥹
 
 RP is allowed, but not when I’m mad/upset or sad
