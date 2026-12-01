@@ -8,7 +8,7 @@
 - also my usual pony is **Phil** or another version of **Phil**🥹🥹
 <div align="center">
 <a href="https://github.com/w4div/w4divOCS.git">
-  click here! to know Phil’s Personality !
+  click here! to know Phil’s Personality ! (in gh user w4div)
 </a>
 
 RP is allowed, but not when I’m mad/upset or sad
