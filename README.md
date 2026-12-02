@@ -13,3 +13,6 @@
 
 RP is allowed, but not when I’m mad/upset or sad
 </div>
+I didn't friends with <a href="https://github.com/snowyrescue"
+  Domo/Coal
+</a>
