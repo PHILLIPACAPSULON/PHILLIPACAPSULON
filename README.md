@@ -1,5 +1,5 @@
 # WAXWELL AND DESSA YUME ! SOFTSHARING !!
-![Dessa](https://cdn.phototourl.com/anon/2026-11-29-5147db73-4887-45ee-b983-b577797a3a5e.webp)
+![mainbanner](https://cdn.phototourl.com/anon/2026-12-07-a7741588-5213-45eb-b8da-a7636d978ce9.jpg)
 
 💊 : ”Hello... I occasionally serve as an assistant to *Dessa*. I hope I can do a good job... I really hope I can pull this off...”
 
