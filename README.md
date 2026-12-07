@@ -1,8 +1,6 @@
 # WAXWELL AND DESSA YUME ! SOFTSHARING !!
 ![mainbanner](https://cdn.phototourl.com/anon/2026-12-07-a7741588-5213-45eb-b8da-a7636d978ce9.jpg)
 
-💊 : ”Hello... I occasionally serve as an assistant to *Dessa*. I hope I can do a good job... I really hope I can pull this off...”
-
 - her full name is **Phillipa Capsulon**, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭
 - also sometimes my usual pony is **Phil** or another version of **Phil**🥹🥹
 <div align="center">
