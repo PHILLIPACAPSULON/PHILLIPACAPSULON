@@ -1,4 +1,4 @@
-# WAXWELL AND DESSA YUME ! SOFTSHARING !!
+# THIS ACC WAS ABOUT MY DW OC !
 ![mainbanner](https://cdn.phototourl.com/anon/2026-12-07-a7741588-5213-45eb-b8da-a7636d978ce9.jpg)
 
 - her full name is **Phillipa Capsulon**, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭
