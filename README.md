@@ -10,5 +10,3 @@
 
 RP is allowed, but not when I’m mad/upset or sad
 </div>
-
-I didn't friends with Domo/Coal *(if you have a problem with her or on her dni lists, do not block me over this,, I sit next to her because my friend sit with her)* and pawlickk *(if you have a problem with him, do not block me over this,, I sit next to him because my friend(s) sit with him)*
