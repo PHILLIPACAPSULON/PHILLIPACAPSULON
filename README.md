@@ -8,5 +8,5 @@
   click here! to know Phil’s Personality ! (in gh user w4div)
 </a>
 
-RP is allowed, but not when I’m mad/upset or sad
+RP is allowed !!
 </div>
