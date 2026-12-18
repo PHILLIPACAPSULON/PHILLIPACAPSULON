@@ -7,7 +7,7 @@
 
 <a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality ! *(in gh user w4div)*
 
-halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle">Dyle</a> and Phil like father-daughter, so I stop to yume him with her😥
+halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle">Dyle</a> and Phil are like father-daughter, so I stopped yume him with her , NO DRAMA ! They are NOT same family
 
 RP is allowed !!
 </div>
