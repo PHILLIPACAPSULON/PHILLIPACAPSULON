@@ -24,9 +24,9 @@ RP is allowed !!
 
 🎄”Don’t think of her” but it was me standing in hers workshop, thinking I deserved a gift just like everyone else💊
 
-🧺“Don’t think of her” but it was me walking beside Bassie, wishing I could carry my worries as lightly as her basket💊
+🧺“Don’t think of her” but it was me walking beside her, wishing I could carry my worries as lightly as her basket💊
 
-🎃“Don’t think of her” but it was me laughing at Gourdy’s games before I remembered I wasn’t supposed to stay💊
+🎃“Don’t think of him” but it was me laughing at his games before I remembered I wasn’t supposed to stay💊
 
 🕰️“Don’t think of him” but it was me standing beside him, thinking I didn’t have to hide my anxiety💊
 
