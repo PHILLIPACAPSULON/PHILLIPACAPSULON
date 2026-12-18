@@ -10,11 +10,15 @@
 halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle">Dyle</a> and Phil are like father-daughter, so I change my mind and stopped yume him with her , NO DRAMA ! and They are NOT the same FAMILY
 
 RP is allowed !!
-</div>
 
-#
-🌙“Don’t think of him” but it was me finally feeling calm around he before my thoughts got loud again💊
-🍓“Don’t think of him” but it was me accepting his warmth before I convinced myself I was a burde
-📺“Don’t think of her” but it was me wishing I could stand under the spotlight like her without shaking💊
-🐚“Don’t think of her” but it was me listening to her, wishing someone would remember me like that too💊
-🪨“Don’t think of him” but it was me petting Pebble, pretending everything in the lab was going to be okay💊
+# Don’t think of them
+🌙“Don’t think of him” but it was me finally feeling calm around he before my thoughts got loud again - 💊
+
+🍓“Don’t think of him” but it was me accepting his warmth before I convinced myself I was a burden - 💊
+
+📺“Don’t think of her” but it was me wishing I could stand under the spotlight like her without shaking - 💊
+
+🐚“Don’t think of her” but it was me listening to her, wishing someone would remember me like that too - 💊
+
+🪨“Don’t think of him” but it was me petting Pebble, pretending everything in the lab was going to be okay - 💊
+</div>
