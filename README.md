@@ -4,9 +4,7 @@
 - her full name is **Phillipa Capsulon**, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭
 - also sometimes my usual pony is **Phil** or another version of **Phil**🥹🥹
 <div align="center">
-<a href="https://github.com/w4div/w4divOCS.git">
-  click here! to know Phil’s Personality ! (in gh user w4div)
-</a>
+<a href="https://github.com/w4div/w4divOCS.git">click here!</a>to know Phil’s Personality ! (in gh user w4div)
 
 RP is allowed !!
 </div>
