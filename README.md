@@ -21,4 +21,18 @@ RP is allowed !!
 🐚“Don’t think of her” but it was me listening to her, wishing someone would remember me like that too💊
 
 🪨“Don’t think of him” but it was me petting Pebble, pretending everything in the lab was going to be okay💊
+
+🎄”Don’t think of her” but it was me standing in hers workshop, thinking I deserved a gift just like everyone else💊
+
+🧺“Don’t think of her” but it was me walking beside Bassie, wishing I could carry my worries as lightly as her basket💊
+
+🎃“Don’t think of her” but it was me laughing at Gourdy’s games before I remembered I wasn’t supposed to stay💊
+
+🕰️“Don’t think of him” but it was me standing beside him, thinking I didn’t have to hide my anxiety💊
+
+🌈“Don’t think of him” but it was me believing his smile meant I actually belonged here💊
+
+💉“Don’t think of her” but it was me trying so hard to make her proud that I forgot who I was💊
+
+⚡️“Don’t think of her” but it was me working next to her, thinking I could keep up with them💊
 </div>
