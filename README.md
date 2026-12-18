@@ -35,4 +35,6 @@ RP is allowed !!
 💉“Don’t think of her” but it was me trying so hard to make her proud that I forgot who I was💊
 
 ⚡️“Don’t think of her” but it was me working next to her, thinking I could keep up with them💊
+
+**HOLY THIS IS COUNT AS A LORE ??**
 </div>
