@@ -4,7 +4,9 @@
 - her full name is **Phillipa Capsulon**, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭
 - also sometimes my usual pony is **Phil** or another version of **Phil**🥹🥹
 <div align="center">
-<a href="https://github.com/w4div/w4divOCS.git">click here!</a>to know Phil’s Personality ! (in gh user w4div)
 
+<a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality ! *(in gh user w4div)*
+
+halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle">Dyle</a> and Phil like father-daughter, so I stop to yume him with her😥
 RP is allowed !!
 </div>
