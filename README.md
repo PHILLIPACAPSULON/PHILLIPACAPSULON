@@ -11,5 +11,5 @@ halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki
 
 RP is allowed !!
 
-<img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="50"> **“Don’t think of her”** but it was me trying so hard to make <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa">her</a> proud that **I forgot who I was**
+ <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa"><img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="50"></a> **“Don’t think of her”** but it was me trying so hard to make her proud that **I forgot who I was**
 </div>
