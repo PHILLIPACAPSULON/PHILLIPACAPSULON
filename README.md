@@ -7,9 +7,9 @@
 
 <a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality ! *(in gh user w4div)*
 
-halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle">Dyle</a> and Phil are like father-daughter, so I change my mind and stopped yume him with her , NO DRAMA ! and They are NOT the same FAMILY
+halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle"><img src="https://cdn.phototourl.com/anon/2026-12-19-063b1527-faa6-4a5b-9fc4-766ec4364005.webp" width="45">Dyle</a> and Phil are like father-daughter, so I change my mind and stopped yume him with her , NO DRAMA ! and They are NOT the same FAMILY
 
 RP is allowed !!
 
- <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa"><img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="50"></a> **“Don’t think of her”** but it was me trying so hard to make her proud that **I forgot who I was**
+ <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa"><img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="45"></a> **“Don’t think of her”** but it was me trying so hard to make her proud that **I forgot who I was**
 </div>
