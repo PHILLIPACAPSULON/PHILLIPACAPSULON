@@ -5,9 +5,13 @@
 - also sometimes my usual pony is **Phil** or another version of **Phil**🥹🥹
 <div align="center">
 
-<a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality ! *(in gh user w4div)*
+<a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality !
 
 halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle"><img src="https://cdn.phototourl.com/anon/2026-12-19-063b1527-faa6-4a5b-9fc4-766ec4364005.webp" width="45">Dyle</a> and Phil are like father-daughter, so I change my mind and stopped yume him with her , NO DRAMA ! and They are NOT the same FAMILY
+
+HER design is right here OVER here
+
+<img src="https://cdn.phototourl.com/anon/2026-12-19-883ea6f6-6c0d-45a5-9824-b2775a78287a.png" width="300">
 
 RP is allowed !!
 
