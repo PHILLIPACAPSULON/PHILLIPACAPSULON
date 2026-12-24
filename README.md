@@ -9,7 +9,7 @@
 
 <sup><sub><a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality !</sub></sup>
 
-<sup><sub>halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle"><img src="https://cdn.phototourl.com/anon/2026-12-19-063b1527-faa6-4a5b-9fc4-766ec4364005.webp" width="45"></a>Dyle and Phil are like father-daughter, so I change my mind and stopped yume him with her , NO DRAMA ! and They are NOT the same FAMILY</sub></sup>
+<sup><sub>halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle"><img src="https://cdn.phototourl.com/anon/2026-12-19-063b1527-faa6-4a5b-9fc4-766ec4364005.webp" width="25"></a>Dyle and Phil are like father-daughter, so I change my mind and stopped yume him with her , NO DRAMA ! and They are NOT the same FAMILY</sub></sup>
 
 <sup><sub>HER design is right here OVER here</sub></sup>
 
@@ -17,5 +17,7 @@
 
 <sup><sub>RP is allowed !!</sub></sup>
 
-<sup><sub><a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa"><img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="45"></a> **“Don’t think of her”** but it was me trying so hard to make her proud that **I forgot who I was**</sub></sup>
+<sup><sub><a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa"><img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="25"></a> **“Don’t think of her”** but it was me trying so hard to make her proud that **I forgot who I was**</sub></sup>
+
+<sub><sup>check dni list in my main. <a href="https://github.com/w4div">click here.</a></sub></sup>
 </div>
