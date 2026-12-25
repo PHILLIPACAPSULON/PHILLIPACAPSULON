@@ -17,7 +17,7 @@
 
 <sup><sub>RP is allowed !!</sub></sup>
 
-<sup><sub><a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa"><img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="25"></a> **“Don’t think of her”** but it was me trying so hard to make her proud that **I forgot who I was**</sub></sup>
+<sup><sub><a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa"><img src="https://cdn.phototourl.com/anon/2026-12-19-3b2b3ed5-c11b-4166-a82f-4b6fcc47acf2.webp" width="25"></a>I was trying so hard to make her proud that **I forgot who I was**</sub></sup>
 
 <sub><sup>check dni list in my main. <a href="https://github.com/w4div">click here.</a></sub></sup>
 </div>
