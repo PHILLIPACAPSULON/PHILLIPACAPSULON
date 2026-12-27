@@ -13,7 +13,7 @@
 
 <sup><sub>HER design is right here OVER here</sub></sup>
 
-<img src="https://cdn.phototourl.com/anon/2026-12-19-883ea6f6-6c0d-45a5-9824-b2775a78287a.png" width="300">
+<img src="https://cdn.phototourl.com/anon/2026-12-19-883ea6f6-6c0d-45a5-9824-b2775a78287a.png" width="250">
 
 <sup><sub>RP is allowed !!</sub></sup>
 
