@@ -26,4 +26,6 @@
 <img src="https://cdn.phototourl.com/anon/2026-12-27-5afdc859-cc41-4ad1-ba25-6a989b65630a.png" width="400">
 
 <sub><sup>Draw by Me</sub></sup>
+
+<img src="https://cdn.phototourl.com/anon/2026-12-27-e11b96f0-2427-44ff-9f0a-154dd646b948.jpg" width="400">
 </div>
