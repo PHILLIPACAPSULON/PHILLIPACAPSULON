@@ -29,5 +29,7 @@
 
 <img src="https://cdn.phototourl.com/anon/2026-12-27-e11b96f0-2427-44ff-9f0a-154dd646b948.jpg" width="400">
 
-<sub><sup>Draw by <a href="https://discord.com/users/804999819122835457">@rzn2396</a> Roblox map name is Draw space</sub></sup>
+<sub><sup>Draw by <a href="https://discord.com/users/804999819122835457">@rzn2396</a></sub></sup>
+
+<sub><sup>Roblox map name is Draw space</sub></sup>
 </div>
