@@ -19,7 +19,7 @@
 
 <sub><sup>check dni list in my main. <a href="https://github.com/w4div">click here.</a></sub></sup>
 
-<img src="https://cdn.phototourl.com/anon/2027-01-02-eb8f1172-1723-4174-b824-457238d4e8ff.png" width="250">
+<img src="https://cdn.phototourl.com/anon/2027-01-02-eb8f1172-1723-4174-b824-457238d4e8ff.png" width="300">
 
 <img src="https://cdn.phototourl.com/anon/2027-01-02-cc160bfc-4e47-4a01-a817-292e1ac3b46d.png" width="400">
 
