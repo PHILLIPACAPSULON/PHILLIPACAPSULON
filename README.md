@@ -5,8 +5,6 @@
 
 <sup><sub>her full name is **Phillipa Capsulon**, NOT **Phillips** or **Philippines** ok😭😭 just warning ok😭😭</sub></sup>
 
-<sup><sub>also sometimes my usual pony is **Phil** or another version of **Phil**🥹🥹</sub></sup>
-
 <sup><sub><a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality !</sub></sup>
 
 <sup><sub>HER design is right here OVER here</sub></sup>
