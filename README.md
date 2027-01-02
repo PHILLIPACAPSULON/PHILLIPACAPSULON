@@ -23,7 +23,7 @@
 
 <img src="https://cdn.phototourl.com/anon/2027-01-02-3bd4e94d-ed3c-4ce2-92c8-3a018fc1e42e.png" width="300">
 
-<img src="https://cdn.phototourl.com/anon/2027-01-02-fc2ab01d-8684-447c-a202-a9a666979d6b.png" width="300">
+<img src="https://cdn.phototourl.com/anon/2027-01-02-53223bc4-5591-4d14-bdb6-7d0855d09e85.png" width="300">
 
 # <sub><sup>Random Art</sub></sup>
 
