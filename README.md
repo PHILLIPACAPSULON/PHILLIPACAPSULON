@@ -17,9 +17,10 @@
 
 <sub><sup>check dni list in my main. <a href="https://github.com/w4div">click here.</a></sub></sup>
 
+# <sub><sup>Top Lethals' Gossip</sub></sup>
+
 <img src="https://cdn.phototourl.com/anon/2027-01-02-eb8f1172-1723-4174-b824-457238d4e8ff.png" width="300">
 
-<img src="https://cdn.phototourl.com/anon/2027-01-02-cc160bfc-4e47-4a01-a817-292e1ac3b46d.png" width="300">
 <img src="https://cdn.phototourl.com/anon/2027-01-02-49bcccd4-490a-4691-8d63-9919e8bb81b8.png" width="300">
 
 <img src="https://cdn.phototourl.com/anon/2027-01-02-0163e047-4a62-4a83-801c-0fada391dd09.png" width="300">
