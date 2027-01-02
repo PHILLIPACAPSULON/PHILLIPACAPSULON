@@ -9,8 +9,6 @@
 
 <sup><sub><a href="https://github.com/w4div/w4divOCS.git">click here!</a> to know Phil’s Personality !</sub></sup>
 
-<sup><sub>halo guys I feel like <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dyle"><img src="https://cdn.phototourl.com/anon/2026-12-19-063b1527-faa6-4a5b-9fc4-766ec4364005.webp" width="25"></a>Dyle and Phil are like father-daughter, so I change my mind and stopped yume him with her , NO DRAMA ! and They are NOT the same FAMILY</sub></sup>
-
 <sup><sub>HER design is right here OVER here</sub></sup>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-19-883ea6f6-6c0d-45a5-9824-b2775a78287a.png" width="200">
@@ -21,7 +19,7 @@
 
 <sub><sup>check dni list in my main. <a href="https://github.com/w4div">click here.</a></sub></sup>
 
-<img src="https://cdn.phototourl.com/anon/2027-01-02-eb8f1172-1723-4174-b824-457238d4e8ff.png" width="400">
+<img src="https://cdn.phototourl.com/anon/2027-01-02-eb8f1172-1723-4174-b824-457238d4e8ff.png" width="250">
 
 <img src="https://cdn.phototourl.com/anon/2027-01-02-cc160bfc-4e47-4a01-a817-292e1ac3b46d.png" width="400">
 
