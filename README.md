@@ -21,6 +21,14 @@
 
 <sub><sup>check dni list in my main. <a href="https://github.com/w4div">click here.</a></sub></sup>
 
+<img src="https://cdn.phototourl.com/anon/2027-01-02-eb8f1172-1723-4174-b824-457238d4e8ff.png" width="400">
+
+<img src="https://cdn.phototourl.com/anon/2027-01-02-cc160bfc-4e47-4a01-a817-292e1ac3b46d.png" width="400">
+
+<img src="https://cdn.phototourl.com/anon/2027-01-02-3bd4e94d-ed3c-4ce2-92c8-3a018fc1e42e.png" width="400">
+
+<img src="https://cdn.phototourl.com/anon/2027-01-02-fc2ab01d-8684-447c-a202-a9a666979d6b.png" width="400">
+
 # <sub><sup>Random Art</sub></sup>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-27-5afdc859-cc41-4ad1-ba25-6a989b65630a.png" width="400">
