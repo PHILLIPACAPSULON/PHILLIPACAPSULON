@@ -21,7 +21,7 @@
 
 <img src="https://cdn.phototourl.com/anon/2027-01-02-cc160bfc-4e47-4a01-a817-292e1ac3b46d.png" width="300">
 
-<img src="https://cdn.phototourl.com/anon/2027-01-02-3bd4e94d-ed3c-4ce2-92c8-3a018fc1e42e.png" width="300">
+<img src="https://cdn.phototourl.com/anon/2027-01-02-b21c2692-8e9e-40d2-9219-01ddab696796.png" width="300">
 
 <img src="https://cdn.phototourl.com/anon/2027-01-02-53223bc4-5591-4d14-bdb6-7d0855d09e85.png" width="300">
 
